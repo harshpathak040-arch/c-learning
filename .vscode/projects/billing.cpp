@@ -204,7 +204,7 @@ void shopping :: add() //to add any product
     cin >> pname;
     cout << "\n\n\t Price of the product";  //price of the new product 
     cin >> price;
-    cout << "\n\n\t Discount on product"; // discount that admin applay on the new added pro
+    cout << "\n\n\t Discount on product"; // discount that admin applay on the new added product
     cin >>dis;
 
     data .open("database.txt", ios::in);
