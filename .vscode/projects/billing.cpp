@@ -220,7 +220,8 @@ else
 {
     data >> c >> n >> p >> d;
 
-    while(!data.eof()) // initializing the data from the file to check if the product code already exists
+    while(!data.eof()) // initializing the data from the file to check if the product 
+                       // code already exists
     {
         if (c == pcode)
         {
