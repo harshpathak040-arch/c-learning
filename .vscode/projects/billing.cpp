@@ -243,7 +243,7 @@ else{
     }
 
     cout<<"\n\n\t\t Record inserted !";
-    goto m;
+    goto m;// go back to main function 
 
 }
 void shopping :: edit()
