@@ -29,7 +29,7 @@ void shopping :: menu()
     m:
     int choice;
     string email;
-    string password;
+    string password;// ...
 
     cout << "\t\t\t\t____________________________________\n";
     cout << "\t\t\t\t                                    \n";
