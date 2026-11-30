@@ -78,13 +78,13 @@ void shopping :: menu()
 
 case 2:
         {
-            buyer();  // Call the buyer function when user selects option 2
+            buyer();  // Call the buyer function when user selects option 2.
     
         }
 
         case 3:
         {
-            exit(0);  // Exit the program when user selects option 3
+            exit(0);  // Exit the program when user selects option 3.
         }
         default:
         {
@@ -100,7 +100,7 @@ void shopping :: administrator()
     m:
     int choice;
     cout << "\n\n\n\t\t\t Administrator menu";
-    cout << "\n\t\t\t|______1) Add the product______|";// admin can add any product 
+    cout << "\n\t\t\t|______1) Add the product______|";// admin can add any product..
     cout << "\n\t\t\t|                              |";
     cout << "\n\t\t\t|______2) Modify the product___|";// can edit old products 
     cout << "\n\t\t\t|                              |";
