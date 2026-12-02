@@ -257,12 +257,7 @@ void shopping :: edit()
     
     int c;
 
-    float p;// Variable to store the product price
-
-    float d;  // Variable to store the product discount
-
-    string n;  // Variable to store the product name
-
+    float p;
     cout << "\n\t\t\t Modify the record";
     cout << "\n\t\t\t Product code :";
     cin >> pkey;
