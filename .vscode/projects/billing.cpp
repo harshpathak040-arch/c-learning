@@ -256,7 +256,7 @@ void shopping :: edit()
     
     int c;
 
-    float p;// e
+    float p;
 
     float d;  // Variable to store the product discount
 
