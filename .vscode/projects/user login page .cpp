@@ -7,7 +7,7 @@ using namespace std;
 // Function declarations (prototypes)
 
 void login ();// login function 
-void registration ();
+void registration (); // registration function 
 void forgot ();
 
 int main (){
