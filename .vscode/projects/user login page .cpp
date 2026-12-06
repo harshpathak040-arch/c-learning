@@ -6,7 +6,7 @@ using namespace std;
 
 // Function declarations (prototypes)
 
-void login ();
+void login ();// login function 
 void registration ();
 void forgot ();
 
